@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.heliog99.optimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRenderDispatcherMixin",
+    "EntityDetailSimplifierMixin",
+    "BlockEntityRenderDispatcherMixin",
+    "ParticleManagerMixin",
+    "LeavesBlockMixin",
+    "DistanceLodMixin",
+    "BlockAnimationCullMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
